@@ -4,14 +4,14 @@ def get_styles():
     @import url('https://fonts.googleapis.com/css2?family=Inter:wght@100;200;300;400;500;600;700;800;900&display=swap');
 
     :root {
-        --theme-color-primary: #4169E1;
-        --theme-color-secondary: #5B8FF9;
-        --theme-color-tertiary: #6B9FFF;
-        --theme-shadow-color: rgba(65, 105, 225, 0.15);
-        --theme-shadow-color-faint: rgba(65, 105, 225, 0.1);
-        --theme-glow-faint: radial-gradient(circle, rgba(65, 105, 225, 0.05) 0%, transparent 70%);
-        --theme-gradient-faint: linear-gradient(135deg, rgba(65, 105, 225, 0.04) 0%, rgba(91, 143, 249, 0.04) 50%, rgba(107, 159, 255, 0.04) 100%);
-        --theme-text-accent: #4169E1;
+        --theme-color-primary: #6157EE;
+        --theme-color-secondary: #7F76F2;
+        --theme-color-tertiary: #A29BF6;
+        --theme-shadow-color: rgba(97, 87, 238, 0.15);
+        --theme-shadow-color-faint: rgba(97, 87, 238, 0.1);
+        --theme-glow-faint: radial-gradient(circle, rgba(97, 87, 238, 0.05) 0%, transparent 70%);
+        --theme-gradient-faint: linear-gradient(135deg, rgba(97, 87, 238, 0.04) 0%, rgba(127, 118, 242, 0.04) 50%, rgba(162, 155, 246, 0.04) 100%);
+        --theme-text-accent: #6157EE;
         --theme-text-muted: rgba(30, 41, 59, 0.75);
 
         --sidebar-width-expanded: 260px;
@@ -21,73 +21,72 @@ def get_styles():
         --sidebar-transition-timing: cubic-bezier(0.34, 1.56, 0.64, 1);
     }
 
-    #\\{\\"index\\"\\:\\"overview\\"\\,\\"type\\"\\:\\"nav-button\\"\\} { --nav-color-primary: #4169E1; }
-    #\\{\\"index\\"\\:\\"metrics\\"\\,\\"type\\"\\:\\"nav-button\\"\\} { --nav-color-primary: #10B981; }
-    #\\{\\"index\\"\\:\\"sentiment\\"\\,\\"type\\"\\:\\"nav-button\\"\\} { --nav-color-primary: #A855F7; }
-    #\\{\\"index\\"\\:\\"text\\"\\,\\"type\\"\\:\\"nav-button\\"\\} { --nav-color-primary: #F97316; }
-    #\\{\\"index\\"\\:\\"data\\"\\,\\"type\\"\\:\\"nav-button\\"\\} { --nav-color-primary: #EAB308; }
-    #\\{\\"index\\"\\:\\"results\\"\\,\\"type\\"\\:\\"nav-button\\"\\} { --nav-color-primary: #F472B6; }
+    #\\{\\"index\\"\\:\\"overview\\"\\,\\"type\\"\\:\\"nav-button\\"\\} { --nav-color-primary: #6157EE; }
+    #\\{\\"index\\"\\:\\"metrics\\"\\,\\"type\\"\\:\\"nav-button\\"\\} { --nav-color-primary: #6157EE; }
+    #\\{\\"index\\"\\:\\"sentiment\\"\\,\\"type\\"\\:\\"nav-button\\"\\} { --nav-color-primary: #6157EE; }
+    #\\{\\"index\\"\\:\\"text\\"\\,\\"type\\"\\:\\"nav-button\\"\\} { --nav-color-primary: #6157EE; }
+    #\\{\\"index\\"\\:\\"data\\"\\,\\"type\\"\\:\\"nav-button\\"\\} { --nav-color-primary: #6157EE; }
+    #\\{\\"index\\"\\:\\"results\\"\\,\\"type\\"\\:\\"nav-button\\"\\} { --nav-color-primary: #6157EE; }
 
     .theme-overview {
-        --theme-color-primary: #4169E1;
-        --theme-color-secondary: #5B8FF9;
-        --theme-color-tertiary: #6B9FFF;
-        --theme-shadow-color: rgba(65, 105, 225, 0.15);
-        --theme-shadow-color-faint: rgba(65, 105, 225, 0.1);
-        --theme-glow-faint: radial-gradient(circle, rgba(65, 105, 225, 0.08) 0%, transparent 70%);
-        --theme-gradient-faint: linear-gradient(135deg, rgba(65, 105, 225, 0.05) 0%, rgba(91, 143, 249, 0.05) 50%, rgba(107, 159, 255, 0.05) 100%);
-        --theme-text-accent: #4169E1;
+        --theme-color-primary: #6157EE;
+        --theme-color-secondary: #7F76F2;
+        --theme-color-tertiary: #A29BF6;
+        --theme-shadow-color: rgba(97, 87, 238, 0.15);
+        --theme-shadow-color-faint: rgba(97, 87, 238, 0.1);
+        --theme-glow-faint: radial-gradient(circle, rgba(97, 87, 238, 0.08) 0%, transparent 70%);
+        --theme-gradient-faint: linear-gradient(135deg, rgba(97, 87, 238, 0.05) 0%, rgba(127, 118, 242, 0.05) 50%, rgba(162, 155, 246, 0.05) 100%);
+        --theme-text-accent: #6157EE;
     }
     .theme-metrics {
-        --theme-color-primary: #10B981;
-        --theme-color-secondary: #22C55E;
-        --theme-color-tertiary: #84CC16;
-        --theme-shadow-color: rgba(16, 185, 129, 0.15);
-        --theme-shadow-color-faint: rgba(16, 185, 129, 0.1);
-        --theme-glow-faint: radial-gradient(circle, rgba(16, 185, 129, 0.08) 0%, transparent 70%);
-        --theme-gradient-faint: linear-gradient(135deg, rgba(16, 185, 129, 0.05) 0%, rgba(34, 197, 94, 0.05) 50%, rgba(132, 204, 22, 0.05) 100%);
-        --theme-text-accent: #10B981;
+        --theme-color-primary: #6157EE;
+        --theme-color-secondary: #7F76F2;
+        --theme-color-tertiary: #A29BF6;
+        --theme-shadow-color: rgba(97, 87, 238, 0.15);
+        --theme-shadow-color-faint: rgba(97, 87, 238, 0.1);
+        --theme-glow-faint: radial-gradient(circle, rgba(97, 87, 238, 0.08) 0%, transparent 70%);
+        --theme-gradient-faint: linear-gradient(135deg, rgba(97, 87, 238, 0.05) 0%, rgba(127, 118, 242, 0.05) 50%, rgba(162, 155, 246, 0.05) 100%);
+        --theme-text-accent: #6157EE;
     }
     .theme-sentiment {
-        --theme-color-primary: #A855F7;
-        --theme-color-secondary: #D946EF;
-        --theme-color-tertiary: #EC4899;
-        --theme-shadow-color: rgba(168, 85, 247, 0.15);
-        --theme-shadow-color-faint: rgba(168, 85, 247, 0.1);
-        --theme-glow-faint: radial-gradient(circle, rgba(168, 85, 247, 0.08) 0%, transparent 70%);
-        --theme-gradient-faint: linear-gradient(135deg, rgba(168, 85, 247, 0.05) 0%, rgba(217, 70, 239, 0.05) 50%, rgba(236, 72, 153, 0.05) 100%);
-        --theme-text-accent: #A855F7;
+        --theme-color-primary: #6157EE;
+        --theme-color-secondary: #7F76F2;
+        --theme-color-tertiary: #A29BF6;
+        --theme-shadow-color: rgba(97, 87, 238, 0.15);
+        --theme-shadow-color-faint: rgba(97, 87, 238, 0.1);
+        --theme-glow-faint: radial-gradient(circle, rgba(97, 87, 238, 0.08) 0%, transparent 70%);
+        --theme-gradient-faint: linear-gradient(135deg, rgba(97, 87, 238, 0.05) 0%, rgba(127, 118, 242, 0.05) 50%, rgba(162, 155, 246, 0.05) 100%);
+        --theme-text-accent: #6157EE;
     }
     .theme-text {
-        --theme-color-primary: #F97316;
-        --theme-color-secondary: #F59E0B;
-        --theme-color-tertiary: #EAB308;
-        --theme-shadow-color: rgba(249, 115, 22, 0.15);
-        --theme-shadow-color-faint: rgba(249, 115, 22, 0.1);
-        --theme-glow-faint: radial-gradient(circle, rgba(249, 115, 22, 0.08) 0%, transparent 70%);
-        --theme-gradient-faint: linear-gradient(135deg, rgba(249, 115, 22, 0.05) 0%, rgba(245, 158, 11, 0.05) 50%, rgba(234, 179, 8, 0.05) 100%);
-        --theme-text-accent: #F97316;
+        --theme-color-primary: #6157EE;
+        --theme-color-secondary: #7F76F2;
+        --theme-color-tertiary: #A29BF6;
+        --theme-shadow-color: rgba(97, 87, 238, 0.15);
+        --theme-shadow-color-faint: rgba(97, 87, 238, 0.1);
+        --theme-glow-faint: radial-gradient(circle, rgba(97, 87, 238, 0.08) 0%, transparent 70%);
+        --theme-gradient-faint: linear-gradient(135deg, rgba(97, 87, 238, 0.05) 0%, rgba(127, 118, 242, 0.05) 50%, rgba(162, 155, 246, 0.05) 100%);
+        --theme-text-accent: #6157EE;
     }
     .theme-data {
-        --theme-color-primary: #EAB308;
-        --theme-color-secondary: #F59E0B;
-        --theme-color-tertiary: #F97316;
-        --theme-shadow-color: rgba(234, 179, 8, 0.15);
-        --theme-shadow-color-faint: rgba(234, 179, 8, 0.1);
-        --theme-glow-faint: radial-gradient(circle, rgba(234, 179, 8, 0.08) 0%, transparent 70%);
-        --theme-gradient-faint: linear-gradient(135deg, rgba(234, 179, 8, 0.05) 0%, rgba(245, 158, 11, 0.05) 50%, rgba(249, 115, 22, 0.05) 100%);
-        --theme-text-accent: #EAB308;
+        --theme-color-primary: #6157EE;
+        --theme-color-secondary: #7F76F2;
+        --theme-color-tertiary: #A29BF6;
+        --theme-shadow-color: rgba(97, 87, 238, 0.15);
+        --theme-shadow-color-faint: rgba(97, 87, 238, 0.1);
+        --theme-glow-faint: radial-gradient(circle, rgba(97, 87, 238, 0.08) 0%, transparent 70%);
+        --theme-gradient-faint: linear-gradient(135deg, rgba(97, 87, 238, 0.05) 0%, rgba(127, 118, 242, 0.05) 50%, rgba(162, 155, 246, 0.05) 100%);
+        --theme-text-accent: #6157EE;
     }
-
     .theme-results {
-        --theme-color-primary: #F472B6;
-        --theme-color-secondary: #EC4899;
-        --theme-color-tertiary: #F9A8D4;
-        --theme-shadow-color: rgba(244, 114, 182, 0.15);
-        --theme-shadow-color-faint: rgba(244, 114, 182, 0.1);
-        --theme-glow-faint: radial-gradient(circle, rgba(244, 114, 182, 0.08) 0%, transparent 70%);
-        --theme-gradient-faint: linear-gradient(135deg, rgba(244, 114, 182, 0.05) 0%, rgba(236, 72, 153, 0.05) 50%, rgba(249, 168, 212, 0.05) 100%);
-        --theme-text-accent: #F472B6;
+        --theme-color-primary: #6157EE;
+        --theme-color-secondary: #7F76F2;
+        --theme-color-tertiary: #A29BF6;
+        --theme-shadow-color: rgba(97, 87, 238, 0.15);
+        --theme-shadow-color-faint: rgba(97, 87, 238, 0.1);
+        --theme-glow-faint: radial-gradient(circle, rgba(97, 87, 238, 0.08) 0%, transparent 70%);
+        --theme-gradient-faint: linear-gradient(135deg, rgba(97, 87, 238, 0.05) 0%, rgba(127, 118, 242, 0.05) 50%, rgba(162, 155, 246, 0.05) 100%);
+        --theme-text-accent: #6157EE;
     }
 
     @keyframes fadeIn {
@@ -708,14 +707,14 @@ def get_styles():
     }
     .data-table th {
         padding: 20px 22px;
-        background: rgba(65, 105, 225, 0.04);
+        background: rgba(97, 87, 238, 0.04);
         font-weight: 800 !important;
         font-size: 13px !important;
         text-transform: uppercase;
         letter-spacing: 1.1px;
         color: rgba(51, 65, 85, 0.75) !important;
         text-align: left;
-        border-bottom: 1px solid rgba(65, 105, 225, 0.1);
+        border-bottom: 1px solid rgba(97, 87, 238, 0.1);
     }
     .data-table td {
         padding: 18px 22px;
@@ -728,10 +727,10 @@ def get_styles():
     .data-table tbody td:last-child {
         color: rgba(30, 41, 59, 0.95) !important;
         font-weight: 800;
-        background: linear-gradient(135deg, rgba(65, 105, 225, 0.05) 0%, rgba(91, 143, 249, 0.04) 100%);
+        background: linear-gradient(135deg, rgba(97, 87, 238, 0.05) 0%, rgba(127, 118, 242, 0.04) 100%);
     }
     .data-table tr:hover {
-        background: rgba(65, 105, 225, 0.04);
+        background: rgba(97, 87, 238, 0.04);
         transform: scale(1.001);
     }
     .data-table tr:last-child td {

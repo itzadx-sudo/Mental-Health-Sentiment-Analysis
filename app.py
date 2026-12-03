@@ -469,7 +469,7 @@ def render_results():
         title="H1: Negative Sentiment",
         result="Confirmed",
         icon="mdi:check-circle-outline",
-        icon_color="#10B981",
+        icon_color="#6157EE",
         description="Analysis of the 'Average Polarity Treemap' and 'Sentiment Intensity' charts confirms this. Categories like 'Anxiety' and 'Depression' exhibit significantly lower average polarity (more negative) compared to 'Normal' posts."
     )
 
@@ -477,7 +477,7 @@ def render_results():
         title="H2: Specific Keywords",
         result="Confirmed",
         icon="mdi:check-circle-outline",
-        icon_color="#10B981",
+        icon_color="#6157EE",
         description="The 'Text Analysis' page strongly supports this. Filtering for categories like 'Depression' reveals unique and distinct top words (e.g., 'suicidal', 'hopeless') not found in 'Normal' posts, indicating unique linguistic patterns."
     )
 
@@ -485,7 +485,7 @@ def render_results():
         title="H3: Uneven Distribution",
         result="Confirmed",
         icon="mdi:check-circle-outline",
-        icon_color="#10B981",
+        icon_color="#6157EE",
         description="The 'Category Distribution' chart on the 'Metrics' page clearly validates this. 'Normal' is the largest category overall, followed by 'Depression' (the largest mental health condition category) and 'Suicidal', which provides critical context for the entire analysis."
     )
 
@@ -652,7 +652,7 @@ def update_text_analysis(category):
     word_freq = get_word_frequency(filtered, category=category)
     bigram_freq = get_bigram_frequency(filtered, category=category)
 
-    fig_word = create_word_frequency_chart(word_freq, '#F97316', f"Top Words - {category}")
+    fig_word = create_word_frequency_chart(word_freq, '#6157EE', f"Top Words - {category}")
     fig_word.update_layout(height=500)
     stored_figures['text_words'] = fig_word
 
