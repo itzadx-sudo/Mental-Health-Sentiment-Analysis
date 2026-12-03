@@ -37,38 +37,79 @@ This project processes 49,645 social media statements across seven categories (A
 
 ```
 Mental-Health-Sentiment-Analysis/
-├── Dashboard/
-│   ├── Source Data/
-│   │   └── Combined Data.csv
-│   ├── app.py              # Main Dash application and layout
-│   ├── functions.py        # Data loading, NLP, and sentiment processing
-│   ├── visualizations.py   # Plotly chart builders
-│   └── design.py           # CSS stylesheet (glassmorphism theme)
-├── User Guide/
-│   └── User Guide.md       # Step-by-step setup guide (Windows, macOS, Linux)
-└── requirements.txt
+├── Source Data/
+│   └── Combined Data.csv
+├── app.py              # Main Dash application and layout
+├── functions.py        # Data loading, NLP, and sentiment processing
+├── visualizations.py   # Plotly chart builders
+├── design.py           # CSS stylesheet (glassmorphism theme)
+├── requirements.txt
+└── README.md
 ```
 
 ## Installation & Setup
 
-**Prerequisites:** Python 3.7+
+**Prerequisites:** Python 3.9 or higher. Check with `python --version` (Windows) or `python3 --version` (macOS/Linux). If needed, download it from [python.org/downloads](https://www.python.org/downloads/); on Windows, tick **"Add Python to PATH"** during installation.
+
+### 1. Get the project
+
+Clone the repository, or download the ZIP and extract it somewhere easy to find (e.g. `C:\DashboardProject\` on Windows or `~/Desktop/` on macOS/Linux):
 
 ```bash
-# 1. Clone the repository
 git clone https://github.com/itzadx-sudo/mental-health-sentiment-analysis.git
 cd mental-health-sentiment-analysis
-
-# 2. Install dependencies
-pip install dash plotly pandas textblob nltk dash-iconify
-
-# 3. Run the application
-cd Dashboard
-python app.py
 ```
 
-Open your browser and navigate to **http://localhost:8050**
+Make sure the dataset is present at `Source Data/Combined Data.csv`.
 
-> The app downloads NLTK stopwords automatically on first run. The dataset must be present at `Dashboard/Source Data/Combined Data.csv`.
+### 2. Install dependencies
+
+**Windows (Command Prompt):**
+```cmd
+pip install -r requirements.txt
+python -m textblob.download_corpora
+```
+
+**macOS / Linux:**
+```bash
+pip3 install -r requirements.txt
+python3 -m textblob.download_corpora
+```
+
+On Ubuntu/Debian, install Python and pip first if needed:
+```bash
+sudo apt update
+sudo apt install python3 python3-pip -y
+```
+
+This installs:
+- **Dash, Dash Iconify & Plotly** — interactive web dashboard, icons, and charts
+- **Pandas** — data loading, cleaning, and manipulation
+- **TextBlob & NLTK** — sentiment analysis (polarity and subjectivity) and stopword filtering
+- **`re`** — built into Python, used for text cleaning (no installation needed)
+
+### 3. Run the dashboard
+
+From the project folder:
+
+```bash
+python app.py      # Windows
+python3 app.py     # macOS / Linux
+```
+
+When the terminal shows:
+
+```text
+Searching for 'Combined Data.csv'...
+CLEANING DATA...
+Preparing your Dashboard...
+Launching Dashboard...
+Dash is running on http://127.0.0.1:8050/
+```
+
+the dashboard opens automatically in your default browser. If it doesn't, open [http://127.0.0.1:8050/](http://127.0.0.1:8050/) manually.
+
+> NLTK stopwords are downloaded automatically on first run.
 
 ## Key Findings
 
