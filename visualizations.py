@@ -2,7 +2,7 @@ import plotly.graph_objects as go
 import pandas as pd
 
 COLOR_PALETTE = [
-    '#6157EE', '#00B4DB', '#0891B2', '#06B6D4', '#14B8A6',
+    '#c26029', '#00B4DB', '#0891B2', '#06B6D4', '#14B8A6',
     '#10B981', '#22C55E', '#84CC16', '#EAB308', '#F59E0B',
     '#F97316', '#EF4444', '#EC4899', '#D946EF', '#A855F7',
     '#8B5CF6', '#6366F1', '#3B82F6', '#0EA5E9', '#06B6D4'
@@ -302,11 +302,11 @@ def create_comprehensive_statistical_table(df):
     fig = go.Figure(data=[go.Table(
         header=dict(
             values=['Metric', 'Mean', 'Median', 'Std Dev', 'Range'],
-            fill_color='rgba(97, 87, 238, 0.1)',
+            fill_color='rgba(194, 96, 41, 0.1)',
             align='left',
             font=dict(size=13, color='#1e293b', family='Inter', weight=700),
             height=40,
-            line=dict(color='rgba(97, 87, 238, 0.2)', width=1)
+            line=dict(color='rgba(194, 96, 41, 0.2)', width=1)
         ),
         cells=dict(
             values=list(zip(*stats_data)),
@@ -375,7 +375,7 @@ def create_word_length_histogram(df, title="Word Length Distribution"):
         go.Histogram(
             x=df['word_len'],
             marker=dict(
-                color='#6157EE',
+                color='#c26029',
                 line=dict(color='rgba(255, 255, 255, 0.8)', width=1.5),
                 opacity=0.85
             ),
